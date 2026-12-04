@@ -1,0 +1,4 @@
+comp:
+	gcc Main.c DeleteScooter.c NewScooter.c Poisk.c Read.c Redakt.c filevvod.c Zap.c Menu.c -o Menu
+use:
+	./Menu
