@@ -17,5 +17,7 @@ scooter* newscooter(scooter* head) {
     samokat->wheel_size = filevvod();
     printf("Введите количество товара на складе:\n");
     scanf("%d", &samokat->store);
+    getchar();
     samokat->next = head;
     return samokat;
+}
